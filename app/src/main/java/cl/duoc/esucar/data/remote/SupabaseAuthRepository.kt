@@ -1,6 +1,5 @@
 package cl.duoc.esucar.data.remote
-
-import cl.duoc.esucar.data.prefs.SessionStore
+import cl.duoc.esucar.data.prefs.SessionStore 
 import cl.duoc.esucar.data.remote.api.SupabaseAuthApi
 import cl.duoc.esucar.data.remote.api.SupabaseRestApi
 import cl.duoc.esucar.data.remote.dto.AuthResponse
@@ -11,6 +10,7 @@ import cl.duoc.esucar.data.remote.dto.UserMetadata
 import cl.duoc.esucar.domain.model.RolUsuario
 import kotlinx.coroutines.CancellationException
 import retrofit2.HttpException
+
 
 data class SessionInfo(
     val userId: String,
