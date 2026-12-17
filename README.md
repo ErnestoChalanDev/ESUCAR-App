@@ -1,4 +1,4 @@
-# ESUCAR - App móvil (DSY1105)
+# ESUCAR - Desarrollo App Móvil (DSY1105) 
 
 App Android en Kotlin + Jetpack Compose para la Escuela de Suboficiales de Carabineros.
 Los estudiantes consultan material de estudio, registran su progreso y se comunican con el
