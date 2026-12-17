@@ -1,6 +1,6 @@
 package cl.duoc.esucar.core.connectivity
 
-import android.content.Context
+import android.content.*
 import android.net.ConnectivityManager
 import android.net.Network
 import android.net.NetworkCapabilities
@@ -55,6 +55,7 @@ class ConnectivityObserver(context: Context) {
     }
         .distinctUntilChanged()
         .conflate()
+        
 
     private fun isCurrentlyOnline(): Boolean {
         val activeNetwork = connectivityManager.activeNetwork ?: return false
